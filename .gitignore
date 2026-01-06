@@ -1,0 +1,5 @@
+/.claude
+/.dandi_cache
+/.env
+/.env.example
+/__pycache__
